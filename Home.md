@@ -1,0 +1,1 @@
+Sorry we aren't using the Wiki of Github, instead we have our own [documentation website](https://doc.kerberos.io).
